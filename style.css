@@ -1,0 +1,36 @@
+
+body {
+    background-color: #FFFFE0; 
+    margin: 20px;
+    font-family: "新細明體", sans-serif;
+}
+
+.info-block {
+    color: #4B241A;          
+    background-color: #D2B48C; 
+    border: 1px solid #4B241A; 
+    border-radius: 6px;        
+    padding: 10px;
+    margin-bottom: 10px;
+    width: fit-content;       
+}
+
+.photo-block img {
+    width: 400px;             
+    height: 300px;            
+    border: 3px solid green;   
+    border-radius: 10px;       
+    display: block;
+}
+.link-block {
+    margin-top: 20px;
+}
+.btn-link {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #4B241A;   
+    color: white;                 
+    text-decoration: none;        
+    border-radius: 5px;           
+    font-weight: bold;
+}           
